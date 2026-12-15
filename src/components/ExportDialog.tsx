@@ -32,7 +32,7 @@ const FORMATS: FormatOption[] = [
   {
     id: "pdf",
     title: "PDF",
-    description: "Print-ready. Opens your browser’s print dialog — choose Save as PDF.",
+    description: "Print-ready. Opens your browser’s print dialog - choose Save as PDF.",
     icon: Printer,
     tint: "bg-rose-500/10 text-rose-600 dark:text-rose-400",
   },

@@ -28,7 +28,7 @@ const THEMES: Array<{ value: ThemeMode; label: string; icon: typeof Sun }> = [
 
 const SAVE_DELAYS = [
   { value: 500, label: "Fast", hint: "0.5 s after typing stops" },
-  { value: 800, label: "Balanced", hint: "0.8 s — recommended" },
+  { value: 800, label: "Balanced", hint: "0.8 s - recommended" },
   { value: 1500, label: "Relaxed", hint: "1.5 s" },
   { value: 3000, label: "Battery saver", hint: "3 s" },
 ];
@@ -265,7 +265,7 @@ export function AboutDialog({ open, onOpenChange, onOpenShortcuts }: AboutDialog
           About Mero Document
         </span>
       }
-      description="A modern, free document editor built for everyone — with first-class Nepali support."
+      description="A modern, free document editor built for everyone - with first-class Nepali support."
       size="md"
     >
       <div className="flex items-start gap-4">

@@ -93,7 +93,7 @@ export function StatisticsDialog({
         <StatCard
           icon={Clock3}
           label="Reading time"
-          value={stats.readingMinutes === 0 ? "—" : `${stats.readingMinutes} min`}
+          value={stats.readingMinutes === 0 ? "-" : `${stats.readingMinutes} min`}
           hint="About 200 words / min"
         />
         <StatCard

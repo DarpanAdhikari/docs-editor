@@ -53,7 +53,7 @@ export function PageSetupDialog({
             >
               {PAGE_SIZE_OPTIONS.map((size) => (
                 <option key={size} value={size}>
-                  {PAGE_SIZES[size].label} — {PAGE_SIZES[size].widthMm} ×{" "}
+                  {PAGE_SIZES[size].label} - {PAGE_SIZES[size].widthMm} ×{" "}
                   {PAGE_SIZES[size].heightMm} mm
                 </option>
               ))}

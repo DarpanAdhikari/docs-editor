@@ -368,7 +368,7 @@ export default function App() {
   }, [editor, personalWords]);
 
   useEffect(() => {
-    document.title = `${title.trim() || "Untitled document"} — Mero Document`;
+    document.title = `${title.trim() || "Untitled document"} - Mero Document`;
   }, [title]);
 
   useEffect(() => {
@@ -553,7 +553,7 @@ export default function App() {
     const body = [
       editor.getText({ blockSeparator: "\n\n" }).slice(0, 1800),
       "",
-      `— ${title.trim() || "Untitled document"}`,
+      `- ${title.trim() || "Untitled document"}`,
       "Created with Mero Document",
     ].join("\n");
     window.location.href = `mailto:?subject=${encodeURIComponent(

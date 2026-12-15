@@ -451,7 +451,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Print view — the print root is appended to <body> only while printing.
+   Print view - the print root is appended to <body> only while printing.
    -------------------------------------------------------------------------- */
 .print-root {
   display: none;

@@ -103,9 +103,9 @@ repository named `<user>.github.io` is served from the root automatically.
 The dictionary is generated from the legacy `legacy/assets/js/data.json` source by
 `scripts/build-dictionary.mjs` and committed under `public/dictionary/`:
 
-- `words.txt.gz` — one headword per line for spell checking (~113k words).
-- `meanings/<hex>.json.gz` — meanings sharded by the first code point.
-- `meta.json` — shard index and counts.
+- `words.txt.gz` - one headword per line for spell checking (~113k words).
+- `meanings/<hex>.json.gz` - meanings sharded by the first code point.
+- `meta.json` - shard index and counts.
 
 A Web Worker loads and decompresses these files with `DecompressionStream`; the decompression
 helper also tolerates servers that apply `Content-Encoding: gzip` themselves. To rebuild after

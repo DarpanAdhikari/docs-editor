@@ -75,9 +75,9 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       <p>Following our conversation last week, we are pleased to submit our proposal for Everest Logistics’ annual brand refresh. The engagement covers brand strategy, a refreshed visual identity, and a practical rollout kit for your internal teams.</p>
       <p>Our approach is collaborative and evidence-led. We begin with a short discovery workshop, test directions with your customers and staff, then refine a single system that works across print, digital, and vehicle livery.</p>
       <ul>
-        <li><strong>Discovery &amp; strategy</strong> — workshop, interviews, and brand positioning.</li>
-        <li><strong>Identity design</strong> — logo refinement, colour, typography, and motion rules.</li>
-        <li><strong>Rollout toolkit</strong> — templates, signage guidelines, and staff training.</li>
+        <li><strong>Discovery &amp; strategy</strong> - workshop, interviews, and brand positioning.</li>
+        <li><strong>Identity design</strong> - logo refinement, colour, typography, and motion rules.</li>
+        <li><strong>Rollout toolkit</strong> - templates, signage guidelines, and staff training.</li>
       </ul>
       <p>The project will take ten weeks, with checkpoints at the end of each phase. We are happy to walk through the timeline and investment on a call this week.</p>
       <p>We look forward to working with you.</p>
@@ -100,20 +100,20 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       <h2><span style="${SANS}color: #1e293b;">Professional Summary</span></h2>
       <p>Product designer with six years of experience shaping digital services for education, finance, and civic technology. I pair research with careful systems thinking to ship products that are simple to use and easy to maintain.</p>
       <h2><span style="${SANS}color: #1e293b;">Experience</span></h2>
-      <p><strong>Senior Product Designer</strong> — Northstar Studio, Lalitpur<br><em>2022 — Present</em></p>
+      <p><strong>Senior Product Designer</strong> - Northstar Studio, Lalitpur<br><em>2022 - Present</em></p>
       <ul>
         <li>Led end-to-end design for a learning platform used by 40,000 students.</li>
         <li>Built a shared component library that cut design-to-development handoff time by 35%.</li>
         <li>Mentored two junior designers and introduced structured critique rituals.</li>
       </ul>
-      <p><strong>Product Designer</strong> — Hillside Labs, Kathmandu<br><em>2019 — 2022</em></p>
+      <p><strong>Product Designer</strong> - Hillside Labs, Kathmandu<br><em>2019 - 2022</em></p>
       <ul>
         <li>Designed onboarding and billing flows for a subscription fintech product.</li>
         <li>Ran usability testing with rural and first-time smartphone users.</li>
         <li>Partnered with engineering to define accessible UI patterns.</li>
       </ul>
       <h2><span style="${SANS}color: #1e293b;">Education</span></h2>
-      <p><strong>BFA, Communication Design</strong> — Kathmandu University<br><em>2015 — 2019</em></p>
+      <p><strong>BFA, Communication Design</strong> - Kathmandu University<br><em>2015 - 2019</em></p>
       <h2><span style="${SANS}color: #1e293b;">Skills</span></h2>
       <ul>
         <li>Product strategy, user research, interaction design, design systems.</li>
@@ -137,18 +137,18 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       <h2><span style="${OSWALD}font-size: 18px; letter-spacing: 0.08em; color: #111827;">PROFILE</span></h2>
       <p>Multidisciplinary designer focused on public-interest technology. I turn messy research into clear product direction, then work closely with engineers to ship details that hold up.</p>
       <h2><span style="${OSWALD}font-size: 18px; letter-spacing: 0.08em; color: #111827;">EXPERIENCE</span></h2>
-      <p><strong>Lead Designer — Civic Works</strong><br><span style="${MONO}font-size: 12px; color: #dc2626;">2023 — PRESENT</span></p>
+      <p><strong>Lead Designer - Civic Works</strong><br><span style="${MONO}font-size: 12px; color: #dc2626;">2023 - PRESENT</span></p>
       <ul>
         <li>Designed a citizen feedback service across web and SMS.</li>
         <li>Established an accessible design system for three public agencies.</li>
       </ul>
-      <p><strong>Designer — Field Notes</strong><br><span style="${MONO}font-size: 12px; color: #dc2626;">2020 — 2023</span></p>
+      <p><strong>Designer - Field Notes</strong><br><span style="${MONO}font-size: 12px; color: #dc2626;">2020 - 2023</span></p>
       <ul>
         <li>Shipped research tools used by teams in seven countries.</li>
         <li>Introduced weekly prototyping sessions with product and engineering.</li>
       </ul>
       <h2><span style="${OSWALD}font-size: 18px; letter-spacing: 0.08em; color: #111827;">EDUCATION</span></h2>
-      <p><strong>B.Des, Interaction Design</strong> — Ambedkar University<br><span style="${MONO}font-size: 12px; color: #dc2626;">2016 — 2020</span></p>
+      <p><strong>B.Des, Interaction Design</strong> - Ambedkar University<br><span style="${MONO}font-size: 12px; color: #dc2626;">2016 - 2020</span></p>
       <h2><span style="${OSWALD}font-size: 18px; letter-spacing: 0.08em; color: #111827;">SKILLS</span></h2>
       <p>Research · Facilitation · Systems design · Prototyping · Web accessibility · Figma · HTML/CSS</p>
     `,
@@ -169,12 +169,12 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       <h2><span style="${PLAYFAIR}color: #7c3aed;">About me</span></h2>
       <p>I help mission-driven teams tell stories that people actually remember. My work sits at the intersection of research, writing, and campaign design, with a soft spot for clear explanations and thoughtful details.</p>
       <h2><span style="${PLAYFAIR}color: #7c3aed;">Experience</span></h2>
-      <p><strong>Content Lead</strong> — Greenline Energy<br><em>2023 — Present</em></p>
+      <p><strong>Content Lead</strong> - Greenline Energy<br><em>2023 - Present</em></p>
       <ul>
         <li>Built a storytelling framework used across web, social, and investor materials.</li>
         <li>Grew organic newsletter readership from 2,000 to 18,000 subscribers.</li>
       </ul>
-      <p><strong>Brand Writer</strong> — Studio Sājha<br><em>2020 — 2023</em></p>
+      <p><strong>Brand Writer</strong> - Studio Sājha<br><em>2020 - 2023</em></p>
       <ul>
         <li>Wrote campaigns for education and climate organisations across South Asia.</li>
         <li>Shaped a brand voice guide and trained staff in using it consistently.</li>
@@ -182,7 +182,7 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       <h2><span style="${PLAYFAIR}color: #7c3aed;">Skills</span></h2>
       <p>Editorial strategy · Copywriting · Campaign planning · Community research · Analytics · Workshops</p>
       <h2><span style="${PLAYFAIR}color: #7c3aed;">Education</span></h2>
-      <p><strong>MA, Media Studies</strong> — Tribhuvan University · 2021</p>
+      <p><strong>MA, Media Studies</strong> - Tribhuvan University · 2021</p>
     `,
   },
   {
@@ -319,7 +319,7 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       </ol>
       <h2><span style="${PLAYFAIR}color: #b45309;">Tips</span></h2>
       <ul>
-        <li>Do not overmix the batter — a few lumps keep the pancakes tender.</li>
+        <li>Do not overmix the batter - a few lumps keep the pancakes tender.</li>
         <li>Let the batter rest for five minutes before cooking.</li>
         <li>Swap strawberries for banana or blueberries if you prefer.</li>
       </ul>
@@ -366,7 +366,7 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
     pageSettings: { marginMm: 18, background: "#ffffff" },
     html: `
       <p><span style="${MONO}font-size: 12px; letter-spacing: 0.06em; color: #6366f1;">MEETING NOTES</span></p>
-      <h1><span style="${PLAYFAIR}font-weight: 700; color: #1e293b;">Product review — September</span></h1>
+      <h1><span style="${PLAYFAIR}font-weight: 700; color: #1e293b;">Product review - September</span></h1>
       <p><strong>Date:</strong> Monday, 14 September 2026 · <strong>Time:</strong> 10:00–11:00</p>
       <p><strong>Present:</strong> Asha Rai, John Doe, Mira Thapa, Samir Karki</p>
       <p><strong>Apologies:</strong> Priya Shrestha</p>
@@ -388,10 +388,10 @@ export const DOCUMENT_TEMPLATES: DocumentTemplate[] = [
       </ul>
       <h2><span style="${SANS}color: #6366f1;">Action items</span></h2>
       ${taskList([
-        { text: "Draft the new trial message — Asha — by 18 Sep" },
-        { text: "Set up experiment tracking — John — by 20 Sep" },
-        { text: "Share weekly results in the product channel — Mira — every Friday" },
-        { text: "Book the next review meeting — Samir — by 21 Sep" },
+        { text: "Draft the new trial message - Asha - by 18 Sep" },
+        { text: "Set up experiment tracking - John - by 20 Sep" },
+        { text: "Share weekly results in the product channel - Mira - every Friday" },
+        { text: "Book the next review meeting - Samir - by 21 Sep" },
       ])}
       <h2><span style="${SANS}color: #6366f1;">Next meeting</span></h2>
       <p>Monday, 12 October 2026, at 10:00. Agenda: experiment results and November planning.</p>

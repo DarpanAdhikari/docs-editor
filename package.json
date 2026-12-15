@@ -2,7 +2,7 @@
   "name": "mero-document",
   "private": true,
   "version": "2.0.0",
-  "description": "Mero Document — a modern, offline-capable rich document editor with Nepali language tools.",
+  "description": "Mero Document - a modern, offline-capable rich document editor with Nepali language tools.",
   "type": "module",
   "scripts": {
     "dev": "vite",
