@@ -1,0 +1,504 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* --------------------------------------------------------------------------
+   Self-hosted fonts (subset files copied into src/assets/fonts).
+   -------------------------------------------------------------------------- */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./assets/fonts/inter-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./assets/fonts/inter-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Lora";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./assets/fonts/lora-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Lora";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./assets/fonts/lora-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("./assets/fonts/playfair-display-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  font-style: italic;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("./assets/fonts/playfair-display-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("./assets/fonts/roboto-mono-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  font-style: italic;
+  font-weight: 100 700;
+  font-display: swap;
+  src: url("./assets/fonts/roboto-mono-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Oswald";
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url("./assets/fonts/oswald-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Noto Sans Devanagari";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./assets/fonts/noto-sans-devanagari-devanagari-wght-normal.woff2")
+    format("woff2-variations");
+  unicode-range:
+    U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF,
+    U+11B00-11B0A;
+}
+
+@font-face {
+  font-family: "Noto Sans Devanagari";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./assets/fonts/noto-sans-devanagari-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("./assets/fonts/noto-serif-devanagari-devanagari-wght-normal.woff2")
+    format("woff2-variations");
+  unicode-range:
+    U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF,
+    U+11B00-11B0A;
+}
+
+@font-face {
+  font-family: "Noto Serif Devanagari";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("./assets/fonts/noto-serif-devanagari-latin-wght-normal.woff2")
+    format("woff2-variations");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Caveat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./assets/fonts/caveat-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Caveat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("./assets/fonts/caveat-latin-700-normal.woff2") format("woff2");
+}
+
+/* --------------------------------------------------------------------------
+   Design tokens (light + dark). Exposed to Tailwind via @theme inline.
+   -------------------------------------------------------------------------- */
+:root {
+  --background: oklch(0.985 0.003 247.9);
+  --foreground: oklch(0.21 0.034 264.7);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.034 264.7);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.034 264.7);
+  --primary: oklch(0.55 0.2 262.9);
+  --primary-foreground: oklch(0.985 0.003 247.9);
+  --secondary: oklch(0.955 0.008 255.8);
+  --secondary-foreground: oklch(0.27 0.03 264.7);
+  --muted: oklch(0.965 0.005 255.5);
+  --muted-foreground: oklch(0.52 0.025 258.1);
+  --accent: oklch(0.948 0.014 255.5);
+  --accent-foreground: oklch(0.25 0.03 264.7);
+  --destructive: oklch(0.6 0.215 25.6);
+  --destructive-foreground: oklch(0.985 0.003 247.9);
+  --border: oklch(0.912 0.008 255.6);
+  --input: oklch(0.912 0.008 255.6);
+  --ring: oklch(0.6 0.17 262.9);
+  --sidebar: oklch(0.975 0.005 255.5);
+  --sidebar-foreground: oklch(0.21 0.034 264.7);
+  --brand-accent: oklch(0.72 0.17 50.3);
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: oklch(0.155 0.02 265);
+  --foreground: oklch(0.965 0.005 255.5);
+  --card: oklch(0.2 0.02 265);
+  --card-foreground: oklch(0.965 0.005 255.5);
+  --popover: oklch(0.215 0.02 265);
+  --popover-foreground: oklch(0.965 0.005 255.5);
+  --primary: oklch(0.71 0.155 260);
+  --primary-foreground: oklch(0.145 0.02 265);
+  --secondary: oklch(0.26 0.02 265);
+  --secondary-foreground: oklch(0.965 0.005 255.5);
+  --muted: oklch(0.245 0.02 265);
+  --muted-foreground: oklch(0.715 0.02 258);
+  --accent: oklch(0.28 0.022 265);
+  --accent-foreground: oklch(0.965 0.005 255.5);
+  --destructive: oklch(0.66 0.19 25.6);
+  --destructive-foreground: oklch(0.985 0.003 247.9);
+  --border: oklch(0.3 0.02 265);
+  --input: oklch(0.3 0.02 265);
+  --ring: oklch(0.71 0.155 260);
+  --sidebar: oklch(0.175 0.02 265);
+  --sidebar-foreground: oklch(0.965 0.005 255.5);
+  --brand-accent: oklch(0.78 0.15 60);
+}
+
+@theme inline {
+  --font-sans: "Inter", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", "Noto Serif Devanagari", ui-serif, Georgia, serif;
+  --font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-brand-accent: var(--brand-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior: none;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 25%, transparent);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  input[type="color"] {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    cursor: pointer;
+    height: 2rem;
+    padding: 2px;
+    width: 2rem;
+  }
+
+  input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+  }
+
+  input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: 0.35rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Helpers & animations
+   -------------------------------------------------------------------------- */
+.editor-backdrop {
+  background-color: var(--background);
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    color-mix(in oklab, var(--foreground) 9%, transparent) 1px,
+    transparent 0
+  );
+  background-size: 22px 22px;
+}
+
+/* Paper sheet inside the editor workspace. */
+.document-sheet {
+  background: var(--page-background, #fff);
+  box-shadow:
+    0 1px 2px rgb(15 23 42 / 6%),
+    0 18px 50px -12px rgb(15 23 42 / 22%);
+  border-radius: 0.25rem;
+  min-height: var(--page-height, 297mm);
+  padding: var(--page-padding, 20mm);
+  transition: background-color 0.2s ease;
+  width: min(100%, var(--page-width, 210mm));
+}
+
+.document-sheet .tiptap {
+  min-height: 60vh;
+}
+
+.document-sheet.is-exporting [data-resize-handle] {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  .document-sheet {
+    border-radius: 0;
+    box-shadow: 0 1px 2px rgb(15 23 42 / 8%);
+    min-height: 70vh;
+    padding: calc(var(--page-padding, 20mm) * 0.5);
+  }
+}
+
+.thin-scrollbar {
+  scrollbar-color: color-mix(in oklab, var(--foreground) 22%, transparent) transparent;
+  scrollbar-width: thin;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+  background: color-mix(in oklab, var(--foreground) 20%, transparent);
+  border-radius: 999px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+}
+
+@keyframes mero-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes mero-pop-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes mero-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes mero-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes mero-recording {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgb(239 68 68 / 45%);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgb(239 68 68 / 0%);
+  }
+}
+
+.mero-overlay[data-state="open"] {
+  animation: mero-fade-in 0.15s ease-out;
+}
+
+.mero-dialog[data-state="open"] {
+  animation: mero-pop-in 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mero-menu[data-state="open"] {
+  animation: mero-fade-in 0.12s ease-out;
+}
+
+.mero-recording {
+  animation: mero-recording 1.6s ease-out infinite;
+}
+
+.skeleton {
+  animation: mero-shimmer 1.6s linear infinite;
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--foreground) 6%, transparent) 25%,
+    color-mix(in oklab, var(--foreground) 12%, transparent) 37%,
+    color-mix(in oklab, var(--foreground) 6%, transparent) 63%
+  );
+  background-size: 200% 100%;
+}
+
+/* Hide the sidebar transition when the user prefers reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Print view — the print root is appended to <body> only while printing.
+   -------------------------------------------------------------------------- */
+.print-root {
+  display: none;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  body > *:not(.print-root) {
+    display: none !important;
+  }
+
+  .print-root {
+    display: block !important;
+  }
+
+  .print-root .tiptap {
+    font-size: inherit;
+    margin: 0;
+    max-width: none;
+    padding: 0 !important;
+    width: auto;
+    white-space: pre-wrap;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-root .tiptap .spell-error {
+    text-decoration: none !important;
+  }
+
+  .print-root .tiptap .ProseMirror-search-match,
+  .print-root .tiptap .ProseMirror-active-search-match {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .print-root .tiptap [data-resize-handle] {
+    display: none !important;
+  }
+
+  .print-root .tiptap img.ProseMirror-selectednode {
+    outline: none !important;
+  }
+}

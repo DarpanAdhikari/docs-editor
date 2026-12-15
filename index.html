@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#2f6fed" />
+    <title>Mero Document — Free offline document editor</title>
+    <meta
+      name="description"
+      content="Mero Document is a fast, private, offline-ready document editor with rich formatting, templates, charts, exports and Nepali spell check."
+    />
+    <meta
+      name="keywords"
+      content="document editor, word processor, nepali spell check, offline editor, free document editor, templates, resume builder, Mero Document"
+    />
+    <meta name="author" content="Darpan Adhikari" />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mero Document — Free offline document editor" />
+    <meta
+      property="og:description"
+      content="Write, format, design and export documents right in your browser. Works offline, private by design."
+    />
+    <meta property="og:image" content="%BASE_URL%og-image.png" />
+    <meta property="og:site_name" content="Mero Document" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mero Document — Free offline document editor" />
+    <meta
+      name="twitter:description"
+      content="Write, format, design and export documents right in your browser. Works offline, private by design."
+    />
+    <meta name="twitter:image" content="%BASE_URL%og-image.png" />
+    <script>
+      // Apply the saved theme before paint to avoid a flash of the wrong theme.
+      (() => {
+        try {
+          const stored = localStorage.getItem("mero.theme");
+          const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          const dark = stored === "dark" || (stored !== "light" && prefersDark);
+          document.documentElement.classList.toggle("dark", dark);
+          document.documentElement.style.colorScheme = dark ? "dark" : "light";
+        } catch {
+          /* localStorage is unavailable; default to light. */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Mero Document needs JavaScript enabled to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

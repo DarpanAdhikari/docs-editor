@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "sourceEntries": 123374,
+  "spellWords": 113509,
+  "meaningEntries": 123491,
+  "shardCount": 45,
+  "wordsGzBytes": 434550,
+  "meaningsGzBytes": 3855340,
+  "shards": [
+    {
+      "code": "0950",
+      "count": 3,
+      "bytes": 621
+    },
+    {
+      "code": "0905",
+      "count": 8390,
+      "bytes": 269913
+    },
+    {
+      "code": "0906",
+      "count": 2649,
+      "bytes": 81576
+    },
+    {
+      "code": "0907",
+      "count": 551,
+      "bytes": 18241
+    },
+    {
+      "code": "0908",
+      "count": 72,
+      "bytes": 2994
+    },
+    {
+      "code": "0909",
+      "count": 2665,
+      "bytes": 79204
+    },
+    {
+      "code": "090a",
+      "count": 98,
+      "bytes": 3206
+    },
+    {
+      "code": "090b",
+      "count": 106,
+      "bytes": 4776
+    },
+    {
+      "code": "090f",
+      "count": 710,
+      "bytes": 22017
+    },
+    {
+      "code": "0910",
+      "count": 160,
+      "bytes": 5933
+    },
+    {
+      "code": "0913",
+      "count": 518,
+      "bytes": 14308
+    },
+    {
+      "code": "0914",
+      "count": 208,
+      "bytes": 7620
+    },
+    {
+      "code": "0915",
+      "count": 7578,
+      "bytes": 247884
+    },
+    {
+      "code": "0916",
+      "count": 2986,
+      "bytes": 88029
+    },
+    {
+      "code": "0917",
+      "count": 4095,
+      "bytes": 134287
+    },
+    {
+      "code": "0918",
+      "count": 1904,
+      "bytes": 52855
+    },
+    {
+      "code": "0919",
+      "count": 158,
+      "bytes": 4176
+    },
+    {
+      "code": "091a",
+      "count": 4258,
+      "bytes": 127753
+    },
+    {
+      "code": "091b",
+      "count": 2107,
+      "bytes": 63879
+    },
+    {
+      "code": "091c",
+      "count": 3818,
+      "bytes": 120041
+    },
+    {
+      "code": "091d",
+      "count": 1660,
+      "bytes": 46961
+    },
+    {
+      "code": "091e",
+      "count": 3,
+      "bytes": 385
+    },
+    {
+      "code": "091f",
+      "count": 1565,
+      "bytes": 49682
+    },
+    {
+      "code": "0920",
+      "count": 962,
+      "bytes": 26754
+    },
+    {
+      "code": "0921",
+      "count": 1145,
+      "bytes": 33127
+    },
+    {
+      "code": "0922",
+      "count": 906,
+      "bytes": 25456
+    },
+    {
+      "code": "0923",
+      "count": 2,
+      "bytes": 391
+    },
+    {
+      "code": "0924",
+      "count": 3474,
+      "bytes": 98662
+    },
+    {
+      "code": "0925",
+      "count": 1092,
+      "bytes": 28831
+    },
+    {
+      "code": "0926",
+      "count": 4315,
+      "bytes": 139295
+    },
+    {
+      "code": "0927",
+      "count": 2045,
+      "bytes": 65808
+    },
+    {
+      "code": "0928",
+      "count": 4662,
+      "bytes": 145203
+    },
+    {
+      "code": "092a",
+      "count": 11399,
+      "bytes": 373582
+    },
+    {
+      "code": "092b",
+      "count": 2193,
+      "bytes": 67865
+    },
+    {
+      "code": "092c",
+      "count": 6372,
+      "bytes": 177594
+    },
+    {
+      "code": "092d",
+      "count": 3603,
+      "bytes": 115890
+    },
+    {
+      "code": "092e",
+      "count": 6577,
+      "bytes": 201258
+    },
+    {
+      "code": "092f",
+      "count": 1055,
+      "bytes": 33132
+    },
+    {
+      "code": "0930",
+      "count": 3618,
+      "bytes": 114781
+    },
+    {
+      "code": "0932",
+      "count": 3637,
+      "bytes": 105659
+    },
+    {
+      "code": "0935",
+      "count": 4199,
+      "bytes": 147750
+    },
+    {
+      "code": "0936",
+      "count": 1845,
+      "bytes": 65390
+    },
+    {
+      "code": "0937",
+      "count": 86,
+      "bytes": 4693
+    },
+    {
+      "code": "0938",
+      "count": 10717,
+      "bytes": 337911
+    },
+    {
+      "code": "0939",
+      "count": 3325,
+      "bytes": 99967
+    }
+  ]
+}
